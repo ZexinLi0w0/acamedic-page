@@ -93,3 +93,45 @@
     }
   }
 }
+
+.paper-detail {
+  overflow-wrap: break-word;
+
+  .article-container {
+    max-width: 54rem;
+    margin: 0;
+    padding: clamp(2rem, 5vw, 4rem) 0 1.5rem !important;
+  }
+  h1 {
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    line-height: 1.1;
+    letter-spacing: -.025em;
+  }
+  .article-metadata { color: var(--profile-muted); line-height: 1.65; }
+  .btn-page-header {
+    color: #155e91;
+    border-color: var(--profile-rule);
+    &:hover, &:focus-visible { background: #46352a; color: #fff; }
+  }
+  .paper-body {
+    width: calc(100% - 3rem);
+    max-width: 1120px;
+    margin: 2rem auto;
+    > * { max-width: 76ch; }
+    h2 { font-size: 1.8rem; }
+    a { color: #155e91; }
+  }
+  .pub-abstract { line-height: 1.7; text-align: start; }
+  .paper-facts {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: .5rem 1.25rem;
+    border-block: 1px solid var(--profile-rule);
+    padding-block: 1rem;
+    margin-block: 1.5rem;
+    dd { margin: 0; }
+  }
+  @media (max-width: 600px) {
+    .paper-body { width: calc(100% - 2rem); }
+  }
+}

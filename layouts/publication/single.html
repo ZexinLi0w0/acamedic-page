@@ -1,0 +1,29 @@
+{{ define "main" }}
+<article class="paper-detail">
+  <header class="publications-header">
+    <div class="container">
+      {{ partial "profile_nav.html" . }}
+      {{ partial "page_header.html" . }}
+    </div>
+  </header>
+  <div class="paper-body">
+    {{ with .Params.abstract }}
+      <h2>{{ i18n "abstract" }}</h2>
+      <div class="pub-abstract">{{ . | markdownify }}</div>
+    {{ end }}
+    <dl class="paper-facts">
+      {{ with .Params.publication_types }}
+        {{ $type := index . 0 | string }}
+        {{ $labels := dict "0" "Uncategorized" "1" "Conference paper" "2" "Journal article" "3" "Preprint" "4" "Report" "5" "Book" "6" "Book section" "7" "Thesis" "8" "Patent" }}
+        <dt>{{ i18n "publication_type" }}</dt>
+        <dd><a href="{{ (site.GetPage "section" "publication").RelPermalink }}#{{ $type | anchorize }}">{{ index $labels $type | default (i18n (printf "pub_%s" (replace $type "-" "_"))) | default ($type | humanize) }}</a></dd>
+      {{ end }}
+      {{ with .Params.publication }}
+        <dt>{{ i18n "publication" }}</dt><dd>{{ . | markdownify }}</dd>
+      {{ end }}
+    </dl>
+    <div class="article-style">{{ .Content }}</div>
+    {{ partial "page_footer" . }}
+  </div>
+</article>
+{{ end }}

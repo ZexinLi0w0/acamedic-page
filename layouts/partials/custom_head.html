@@ -1,4 +1,4 @@
-{{ if or .IsHome (eq .Layout "publications-index") }}
+{{ if or .IsHome (eq .Layout "publications-index") (and .IsPage (eq .Section "publication")) }}
 <style>
   @font-face {
     font-family: "Manrope";
