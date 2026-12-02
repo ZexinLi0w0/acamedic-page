@@ -58,7 +58,7 @@
 <div class="pub-entry">
   <div class="pub-entry__main">
     <div class="pub-entry__title">
-      <a href="{{ or $selection.url $pdf $item.RelPermalink }}"{{ if or $selection.url $pdf }} target="_blank" rel="noopener"{{ end }}>{{ or $selection.title $item.Title }}</a>
+      <a href="{{ $item.RelPermalink }}">{{ or $selection.title $item.Title }}</a>
     </div>
     <div class="pub-entry__authors">
       {{ $authors_html := partial "page_metadata_authors" $item }}
