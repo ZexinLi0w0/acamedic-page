@@ -31,7 +31,13 @@ publication_types: ["1"]
 publication: In *Submission to TECS*
 publication_short: In *Submission to TECS*
 
-abstract: "To appear."
+abstract: >-
+  Multi-robot reinforcement learning relies on cooperation even when an individual robot can
+  benefit at the group's expense. PIMbot studies how robust that cooperation is when one
+  participant can influence both the incentives other robots receive and its own behavior. The
+  framework adapts the balance between these influences as the interaction unfolds. Experiments
+  in Gazebo show how cooperation changes in simulated social dilemmas. A case study on an NVIDIA
+  Jetson Orin Nano measures the cost of running the framework on an embedded device.
   
 # Summary. An optional shortened abstract.
 summary:

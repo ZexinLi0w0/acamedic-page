@@ -30,7 +30,14 @@ publication_types: ["1"]
 publication: In *Arxiv*
 publication_short: In *Arxiv*
 
-abstract: To appear soon.
+abstract: >-
+  Connected vehicles often observe the same objects, yet each vehicle may repeat the full cost
+  of detection. Genie lets vehicles running the Robot Operating System (ROS) reuse those
+  observations through a distributed cache. It combines detections into a shared three-
+  dimensional map and integrates with existing ROS applications without changes to their source
+  code. In experiments with the Autoware Vision Detector on embedded and edge platforms, Genie
+  reduced detection latency by 82% on average. Cached objects could be reused for 31% of
+  incoming requests on average and up to 67% in the evaluated workloads.
   
 # Summary. An optional shortened abstract.
 summary:

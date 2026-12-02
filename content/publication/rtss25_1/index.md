@@ -31,7 +31,14 @@ publication_types: ["1"]
 publication: "In *46th IEEE Real-Time Systems Symposium* 🌟 Outstanding Paper Award"
 publication_short: "In *RTSS'25* 🌟 Outstanding Paper Award"
 
-abstract: "To appear soon."
+abstract: >-
+  LLM inference requests arrive unevenly, and different stages of pipeline-parallel training can
+  leave GPUs idle. LeMix schedules inference and training together across multiple GPUs to make
+  use of this idle capacity while meeting inference response-time targets. It profiles the
+  workloads offline, predicts how they will interfere when they share resources, and adjusts
+  scheduling decisions at runtime. Compared with running training and inference separately,
+  LeMix achieved up to 3.53 times the throughput and up to 2.12 times the rate of meeting
+  response-time targets in the evaluated workloads.
   
 # Summary. An optional shortened abstract.
 summary:
