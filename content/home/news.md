@@ -10,6 +10,7 @@ subtitle:
 design:
   columns: '1'
 ---
+- <time datetime="2026-12">12/2026</time> <span>[MIMONet](/publication/arxiv1/) was accepted for publication in [ACM Transactions on Embedded Computing Systems (TECS)](https://dl.acm.org/journal/tecs).</span>
 - <time datetime="2026-07">07/2026</time> <span>Join NTU’s [Hardware & Embedded Systems Lab (HESL)](https://www.ntu.edu.sg/hesl) as a postdoctoral fellow with Dr. [Arvind Easwaran](https://personal.ntu.edu.sg/arvinde/).</span>
 - <time datetime="2026-07">07/2026</time> <span>One paper is accepted by [RTSS'26](https://2026.rtss.org/).</span>
 - <time datetime="2026-05">05/2026</time> <span>Defended my Ph.D. dissertation, *Towards Deployable On-Device Machine Learning Systems*, at [UC Riverside](https://www.ucr.edu/).</span>
