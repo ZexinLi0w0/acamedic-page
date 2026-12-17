@@ -18,6 +18,7 @@ content:
       url: https://arxiv.org/abs/2610.36499
       venue: "arXiv preprint"
       cofirst: true
+    - page: /publication/arxiv1
     - page: /publication/rtss26_1
       url_code: https://github.com/ZexinLi0w0/RTCL
       venue: "RTSS'26"
