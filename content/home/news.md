@@ -14,7 +14,7 @@ design:
 - <time datetime="2026-11">11/2026</time> <span>Serve as [RTAS](https://rtas.org/) Program Committee Member.</span>
 - <time datetime="2026-10">10/2026</time> <span>Serve as [ACL ARR](https://aclrollingreview.org/) Area Chair.</span>
 - <time datetime="2026-07">07/2026</time> <span>Join NTU’s [Hardware & Embedded Systems Lab (HESL)](https://www.ntu.edu.sg/hesl) as a postdoctoral fellow with Dr. [Arvind Easwaran](https://personal.ntu.edu.sg/arvinde/).</span>
-- <time datetime="2026-07">07/2026</time> <span>One paper is accepted by [RTSS'26](https://2026.rtss.org/).</span>
+- <time datetime="2026-07">07/2026</time> <span>[AOCL](/publication/rtss26_1/) is accepted by [RTSS'26](https://2026.rtss.org/).</span>
 - <time datetime="2026-05">05/2026</time> <span>Defended my Ph.D. dissertation, *Towards Deployable On-Device Machine Learning Systems*, at [UC Riverside](https://www.ucr.edu/).</span>
 
 <details>
