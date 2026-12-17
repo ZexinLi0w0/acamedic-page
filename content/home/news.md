@@ -10,7 +10,7 @@ subtitle:
 design:
   columns: '1'
 ---
-- <time datetime="2026-12">12/2026</time> <span>[MIMONet](/publication/arxiv1/) was accepted for publication in [ACM Transactions on Embedded Computing Systems (TECS)](https://dl.acm.org/journal/tecs).</span>
+- <time datetime="2026-12">12/2026</time> <span>[MIMONet](/publication/arxiv1/) is accepted for publication in [ACM Transactions on Embedded Computing Systems (TECS)](https://dl.acm.org/journal/tecs).</span>
 - <time datetime="2026-11">11/2026</time> <span>Serve as [RTAS](https://rtas.org/) Program Committee Member.</span>
 - <time datetime="2026-10">10/2026</time> <span>Serve as [ACL ARR](https://aclrollingreview.org/) Area Chair.</span>
 - <time datetime="2026-07">07/2026</time> <span>Join NTU’s [Hardware & Embedded Systems Lab (HESL)](https://www.ntu.edu.sg/hesl) as a postdoctoral fellow with Dr. [Arvind Easwaran](https://personal.ntu.edu.sg/arvinde/).</span>
