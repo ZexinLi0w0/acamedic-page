@@ -7,6 +7,7 @@ title: "MIMONet: Multi-Input Multi-Output On-Robot Deep Learning"
 authors:
 - Zexin Li
 - Xiaoxi He
+- Yufei Li
 - Wei Yang
 - Lothar Thiele
 - Cong Liu
