@@ -10,6 +10,7 @@ subtitle:
 design:
   columns: '1'
 ---
+- <time datetime="2026-12">12/2026</time> <span>[MERIS](/publication/arxiv5/), the journal extension of [RED (RTSS’23)](/publication/rtss23_2/), is accepted for publication in [ACM TECS](https://dl.acm.org/journal/tecs).</span>
 - <time datetime="2026-12">12/2026</time> <span>[MIMONet](/publication/arxiv1/) is accepted for publication in [ACM Transactions on Embedded Computing Systems (TECS)](https://dl.acm.org/journal/tecs).</span>
 - <time datetime="2026-11">11/2026</time> <span>Serve as [RTAS](https://rtas.org/) Program Committee Member.</span>
 - <time datetime="2026-10">10/2026</time> <span>Serve as [ACL ARR](https://aclrollingreview.org/) Area Chair.</span>
