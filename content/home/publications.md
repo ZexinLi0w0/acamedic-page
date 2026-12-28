@@ -19,8 +19,10 @@ content:
       venue: "arXiv preprint"
       cofirst: true
     - page: /publication/arxiv5
+      venue: "TECS'26"
       cofirst: true
     - page: /publication/arxiv1
+      venue: "TECS'26"
     - page: /publication/rtss26_1
       url_code: https://github.com/ZexinLi0w0/RTCL
       venue: "RTSS'26"
