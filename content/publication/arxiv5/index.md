@@ -53,7 +53,7 @@ featured: false
 #   url: http://example.org
 
 url_pdf: 'https://arxiv.org/pdf/2605.24044'
-url_code: ''
+url_code: 'https://github.com/ZexinLi0w0/RED'
 url_dataset: ''
 url_poster: ''
 url_project: ''
